@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "img": "image/sheets/monada.jpg",
+    "name": " 203025ملزمه المنادي والبدل للصف الثالث الأعدادي",
+    "price": 50,
+    "catetory":"mobiles"
+  },
+  {
+    "id": 2,
+    "img": "image/sheets/revision.prepone.jpg",
+    "name": "202526ملزمة مراجعة نحوية للصف الأول الأعدادي",
+    "price": 50,
+    "catetory":"mobiles"
+  },
+  {
+    "id": 3,
+    "img": "image/sheets/balaga.png",
+    "name": "251044درس البلاغة للمرحله الثانوية",
+    "price": 50,
+    "catetory":"mobiles"
+  },
+  {
+    "id": 4,
+    "img": "image/sheets/adwat elnasb.png",
+    "name": "291887أدوات نصب المضارع",
+    "price": 50,
+    "catetory":"mobiles"
+  }
+]
